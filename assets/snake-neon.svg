@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#070b14"/>
+    </linearGradient>
+    <linearGradient id="snakeGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#22d3ee"/>
+      <stop offset="100%" stop-color="#10b981"/>
+    </linearGradient>
+    <radialGradient id="foodGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#fb7185" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#fb7185" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect x="6" y="6" width="116" height="116" rx="26" fill="url(#bgGrad)" stroke="#22d3ee" stroke-opacity="0.45" stroke-width="3"/>
+
+  <!-- Subtle grid -->
+  <g stroke="#94a3b8" stroke-opacity="0.1" stroke-width="1.5">
+    <line x1="38" y1="16" x2="38" y2="112"/>
+    <line x1="64" y1="16" x2="64" y2="112"/>
+    <line x1="90" y1="16" x2="90" y2="112"/>
+    <line x1="16" y1="38" x2="112" y2="38"/>
+    <line x1="16" y1="64" x2="112" y2="64"/>
+    <line x1="16" y1="90" x2="112" y2="90"/>
+  </g>
+
+  <!-- Food orb with glow -->
+  <circle cx="92" cy="36" r="22" fill="url(#foodGlow)"/>
+  <circle cx="92" cy="36" r="10" fill="#fb7185"/>
+  <circle cx="89" cy="33" r="3" fill="#ffe4e6"/>
+
+  <!-- Neon snake body -->
+  <path d="M 32 94 L 32 64 Q 32 54 42 54 L 68 54 Q 78 54 78 44 L 78 36"
+        fill="none" stroke="url(#snakeGrad)" stroke-width="18" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Snake head highlight & eyes -->
+  <rect x="68" y="26" width="20" height="20" rx="7" fill="#22d3ee"/>
+  <circle cx="74" cy="32" r="2.4" fill="#042f2e"/>
+  <circle cx="82" cy="32" r="2.4" fill="#042f2e"/>
+</svg>

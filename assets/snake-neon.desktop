@@ -1,0 +1,15 @@
+[Desktop Entry]
+Type=Application
+Version=1.0
+Name=Snake Neon
+GenericName=Snake Game
+GenericName[es]=Juego de Snake
+Comment=Native GTK3 + Cairo Snake game with Neon and Classic themes
+Comment[es]=Juego de Snake nativo con GUI integrada (temas Neon y Clásico)
+Exec=snake-neon
+Icon=snake-neon
+Terminal=false
+Categories=Game;ArcadeGame;
+Keywords=snake;arcade;game;juego;retro;neon;
+StartupNotify=true
+StartupWMClass=snake-neon
